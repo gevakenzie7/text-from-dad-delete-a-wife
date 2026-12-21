@@ -5,7 +5,7 @@ Entry for the make.fun bounty
 ($2 pool, top 10). Free entry. Competition page:
 https://make.fun/c/u-ikancesi-text-from-dad-3289d175
 Bounty page:
-https://make.fun/bounty/u-ikancesi-text-from-dad-3289d175
+[make.fun bounty](https://make.fun/bounty/u-ikancesi-text-from-dad-3289d175)
 
 [![make.fun](https://make.fun/badge/u-ikancesi-text-from-dad-3289d175.svg)](https://make.fun/c/u-ikancesi-text-from-dad-3289d175)
 [![rank](https://make.fun/badge/u-ikancesi-text-from-dad-3289d175/gevakenzie7/text-from-dad-delete-a-wife/rank.svg)](https://make.fun/c/u-ikancesi-text-from-dad-3289d175)
